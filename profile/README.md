@@ -1,111 +1,71 @@
-# PaulClawX
-
 <p align="center">
-  <img src="./assets/vision-lab.svg" alt="PaulClawX vision lab: cute agents building reliable workflows with humans" width="100%" />
+  <img src="./assets/paulclawx-hero.svg" alt="PaulClawX — Agent systems for the real world. From human intent to work that gets done." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/paulpanwang">Contact Homepage</a> ·
-  <a href="mailto:pualpanwang@gmail.com">pualpanwang@gmail.com</a>
+  <strong>We build agents that do more than respond.</strong><br>
+  They navigate, investigate, collaborate, and carry work forward.
 </p>
 
 <p align="center">
-  <img alt="language" src="https://img.shields.io/badge/language-Python-3776AB?logo=python&logoColor=white">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-blue">
-  <img alt="focus" src="https://img.shields.io/badge/focus-agentic%20tools-101827">
-  <img alt="vision" src="https://img.shields.io/badge/vision-cute%20tech%20agents-FF8BC7">
+  <a href="#projects">Explore projects</a> &nbsp;·&nbsp;
+  <a href="#how-we-build">How we build</a> &nbsp;·&nbsp;
+  <a href="https://github.com/paulpanwang">Get in touch</a>
 </p>
 
-## What We Build
+<br>
 
-PaulClawX builds agentic tools for real-world workflows. Our work focuses on helping AI agents move beyond demos and operate reliably across browsers, desktop environments, interview training, and multi-agent collaboration.
+## From intent to impact
 
-Our direction is simple: **move agents from “able to act” to “able to deliver.”** Every run should be observable, recoverable, collaborative, and clear enough to diagnose when something fails.
+An impressive demo is only the beginning. We care about the system around the model: the tools it can use, the state it can see, the decisions people can guide, and the traces that make every run easier to understand.
 
-## Product Vision
+**The goal: turn capable agents into dependable collaborators.**
+
+<br>
+
+## Projects
+
+### 01 &nbsp; [Browser Agent ↗](https://github.com/PaulClawX/browser-agent)
+
+**A more capable way to get things done on the web.**
+
+Browser automation and tool use for real tasks, with repeatable runs, action traces, and recovery when workflows encounter the unexpected.
+
+`BROWSER AUTOMATION` &nbsp; `TOOL USE` &nbsp; `RECOVERY`
+
+### 02 &nbsp; [Interview Agent ↗](https://github.com/PaulClawX/interview-agent)
+
+**Practice with a better feedback loop.**
+
+Structured interview practice built around rubrics, prompt iteration, and evaluatable review flows—designed to make improvement visible over time.
+
+`INTERVIEW PRACTICE` &nbsp; `RUBRICS` &nbsp; `EVALUATION`
+
+### 03 &nbsp; [Research Agent ↗](https://github.com/PaulClawX/research-agent)
+
+**From open questions to evidence-aware briefs.**
+
+Research planning, web exploration, source collection, and synthesis that keeps citations and uncertainty in view.
+
+`RESEARCH` &nbsp; `SOURCES` &nbsp; `SYNTHESIS`
+
+<br>
+
+## How we build
+
+| **01 — Human in the loop** | **02 — Visible by design** | **03 — Built to recover** |
+| :--- | :--- | :--- |
+| People set the intent and boundaries; agents handle the repetition. | Actions, state, and errors should be easy to inspect. | Failures are signals to learn from, not dead ends. |
+
+We explore **computer use**, **multi-agent collaboration**, **tracing**, and **evaluation** with the same principle: autonomy should make work clearer, not more opaque.
+
+<br>
+
+---
 
 <p align="center">
-  <img src="./assets/workflow-map.svg" alt="A cute technical workflow map from human intent to observable agent execution" width="100%" />
+  <strong>Never send a human to do a machine’s job.</strong><br>
+  <sub>Made for the work beyond the demo.</sub><br><br>
+  <a href="https://github.com/paulpanwang">GitHub</a> &nbsp;·&nbsp;
+  <a href="mailto:paulpanwang@gmail.com">Contact</a>
 </p>
-
-| Area | What We Are Building Toward |
-| --- | --- |
-| Human + Agent | Agents that collaborate beside people instead of taking over the environment blindly. |
-| Browser Agent | Web task automation with repeatable runs, traceable actions, and recoverable execution. |
-| GUI / Computer Use | Agents that can understand and operate real desktop interfaces to reduce repetitive manual work. |
-| Interview Agent | Structured feedback loops powered by rubrics, prompts, evaluations, and iteration. |
-| Research Agent | Research workflows that search, synthesize, cite sources, and turn open-ended questions into usable briefs. |
-| Multi-Agent Workflows | Multiple roles that split tasks, work in parallel, and consolidate results. |
-| Tracing & Eval | Execution records that capture real behavior, failure modes, and improvement signals beyond polished demos. |
-
-## Active Projects
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">Mission</th>
-      <th align="left">What It Focuses On</th>
-      <th align="center">Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td width="22%">
-        <a href="https://github.com/PaulClawX/browser-agent"><strong>browser-agent</strong></a><br>
-        <sub>Web workflow execution</sub>
-      </td>
-      <td width="28%">
-        Never send a human to do a machine's job.
-      </td>
-      <td width="38%">
-        Browser automation, tool use, repeatable runs, action tracing, failure recovery, and infrastructure that turns page interaction into completed workflows.
-      </td>
-      <td align="center" width="12%">
-        <img alt="active" src="https://img.shields.io/badge/active-7DE7C9?style=flat-square">
-      </td>
-    </tr>
-    <tr>
-      <td width="22%">
-        <a href="https://github.com/PaulClawX/interview-agent"><strong>interview-agent</strong></a><br>
-        <sub>Practice and feedback loops</sub>
-      </td>
-      <td width="28%">
-        Turn practice into structured feedback loops.
-      </td>
-      <td width="38%">
-        Interview practice, rubrics, prompt iteration, evaluatable review flows, and agent collaboration patterns for training and long-term improvement.
-      </td>
-      <td align="center" width="12%">
-        <img alt="active" src="https://img.shields.io/badge/active-FF8BC7?style=flat-square">
-      </td>
-    </tr>
-    <tr>
-      <td width="22%">
-        <a href="https://github.com/PaulClawX/research-agent"><strong>research-agent</strong></a><br>
-        <sub>Traceable research outputs</sub>
-      </td>
-      <td width="28%">
-        Turn scattered information into reliable research briefs.
-      </td>
-      <td width="38%">
-        Research task planning, web exploration, source collection, evidence-aware synthesis, citations, uncertainty notes, and decision-ready summaries.
-      </td>
-      <td align="center" width="12%">
-        <img alt="active" src="https://img.shields.io/badge/active-7AA7FF?style=flat-square">
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## What We Believe
-
-- **Cute can still be rigorous**: the experience can feel lively while the execution layer stays engineered and dependable.
-- **Autonomy should stay visible**: actions, state, and errors should be easy to inspect.
-- **Failures are system inputs**: the clearer the failure record, the more reliable the next run becomes.
-- **Human-agent collaboration is the default**: people provide intent, judgment, and boundaries; agents handle repetition and workflow progress.
-
-## Contact
-
-- GitHub: [https://github.com/paulpanwang](https://github.com/paulpanwang)
-- Email: [pualpanwang@gmail.com](mailto:pualpanwang@gmail.com)
